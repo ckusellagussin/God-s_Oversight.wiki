@@ -17,4 +17,6 @@ ______________________________________________________________________________
 ______________________________________________________________________________
 <h3> What is God's Oversight? </h3>
 <p>God's Oversight is a mutant creation system that provides the player with new powers to give to your pawns. These powers are very powerful but all great powers come with drawbacks. The mod comes with new buildings, powers that your pawns can obtain through a rewarding mining, research and build process along with new resources that are highly valuable but dangerous if they aren't dealt with properly.</p>
+______________________________________________________________________________
+
 
